@@ -1,9 +1,9 @@
 {
-  "version": "0.2.8",
-  "notes": "Easier to read rules: the Rulebook and Factions pages have more line spacing, a gap between paragraphs, proper bullet and step indents, and bold labels on each rule. The My Faction drawer scrolls at a readable size with one meter per line.",
-  "game": "builds/0.2.8/CrittersOfCalamity-win64.zip",
-  "gameSize": 48155390,
-  "gameSha256": "9c2c3a1d96e9a54f0856b8e8855bda2ec8725b6937fe96d1f963823247241a64",
+  "version": "0.2.9",
+  "notes": "New title screen and Play menu with patch notes and a guided Tutorial; music; click-to-roll battle dice; at most 2 factions per tile; smaller 90-tile board; Citadel setup ring of 3; Looted Vault and Rummage changes; difficulty updates; explained Authority scoring; minimizable log and selected tile; rulebook rewritten for the digital game.",
+  "game": "builds/0.2.9/CrittersOfCalamity-win64.zip",
+  "gameSize": 50973706,
+  "gameSha256": "dafd9d6e94dc83c60f1428083665c01463e36887a4d8ce605d352950e4a96b5a",
   "launcher": "launcher/Launcher.exe",
-  "launcherVersion": "1.1.2"
+  "launcherVersion": "1.2.0"
 }

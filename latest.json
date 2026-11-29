@@ -1,9 +1,9 @@
 {
-  "version": "0.2.9",
-  "notes": "New title screen and Play menu with patch notes and a guided Tutorial; music; click-to-roll battle dice; at most 2 factions per tile; smaller 90-tile board; Citadel setup ring of 3; Looted Vault and Rummage changes; difficulty updates; explained Authority scoring; minimizable log and selected tile; rulebook rewritten for the digital game.",
-  "game": "builds/0.2.9/CrittersOfCalamity-win64.zip",
-  "gameSize": 50973706,
-  "gameSha256": "dafd9d6e94dc83c60f1428083665c01463e36887a4d8ce605d352950e4a96b5a",
+  "version": "0.3.0",
+  "notes": "Up to 4 factions per tile (6 each, 12 total); crafted card counts in the top bar; private Draw phase popup; illegal plays explained in the activity feed; Forage popups say why; choose resources for Curly Tail's Hunger and for Traded Goods; new Hunger penalty; Golden Chest Plate, Tar Pit, Prayer Beads, Broken Pickaxe and Crucifixion changes; Bunker, Squirrel and Burrow setup rings; 3 stream branches removed; Capybara streams off the outer ring; pink Horde; rulebook updated.",
+  "game": "builds/0.3.0/CrittersOfCalamity-win64.zip",
+  "gameSize": 50979230,
+  "gameSha256": "860afde9c4dc5996a03915958c21ec4a7be3c7a5552fd328f5bfc5c47d9954fe",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.2.0"
 }

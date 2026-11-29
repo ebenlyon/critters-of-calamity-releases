@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "notes": "Up to 4 factions per tile (6 each, 12 total); crafted card counts in the top bar; private Draw phase popup; illegal plays explained in the activity feed; Forage popups say why; choose resources for Curly Tail's Hunger and for Traded Goods; new Hunger penalty; Golden Chest Plate, Tar Pit, Prayer Beads, Broken Pickaxe and Crucifixion changes; Bunker, Squirrel and Burrow setup rings; 3 stream branches removed; Capybara streams off the outer ring; pink Horde; rulebook updated.",
-  "game": "builds/0.3.0/CrittersOfCalamity-win64.zip",
-  "gameSize": 50979230,
-  "gameSha256": "860afde9c4dc5996a03915958c21ec4a7be3c7a5552fd328f5bfc5c47d9954fe",
+  "version": "0.4.0",
+  "notes": "Two new factions with their own models: the Carnivorous Queen (Rage, Feeding, four evolution stages, Mutations, Ensnare, Hidden, Chrysalis) and the Glacier Kingdom (Glacier Tiles, Iceberg Walls, Avalanches, Slip and Slide, the Emperor Penguin's Blizzard). Rulebook is now the Eleven Faction Edition.",
+  "game": "builds/0.4.0/CrittersOfCalamity-win64.zip",
+  "gameSize": 52372267,
+  "gameSha256": "749a8d5396ef8cfe671236cb9fa21610642b7a95c22b272ca2429590f3efad1e",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.2.0"
 }

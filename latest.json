@@ -1,9 +1,9 @@
 {
-  "version": "0.4.0",
-  "notes": "Two new factions with their own models: the Carnivorous Queen (Rage, Feeding, four evolution stages, Mutations, Ensnare, Hidden, Chrysalis) and the Glacier Kingdom (Glacier Tiles, Iceberg Walls, Avalanches, Slip and Slide, the Emperor Penguin's Blizzard). Rulebook is now the Eleven Faction Edition.",
-  "game": "builds/0.4.0/CrittersOfCalamity-win64.zip",
-  "gameSize": 52372267,
-  "gameSha256": "749a8d5396ef8cfe671236cb9fa21610642b7a95c22b272ca2429590f3efad1e",
+  "version": "0.4.1",
+  "notes": "New setups for Firestarting Squirrels (Bunker and 2 Squirrels plus 1 adjacent) and the Carnivorous Queen (Queen, Chrysalis and Larvae together, 1 Egg next to her). Capybara Trader guest placement now lets you pick the basic unit and explains when nothing can be placed. Multiplayer: rejoin a game in progress with the same name, rejection reasons shown, safer error handling. Fixes for Goat Draw-phase win, Authority after game over, Ensnare and Canto Inferno on full tiles.",
+  "game": "builds/0.4.1/CrittersOfCalamity-win64.zip",
+  "gameSize": 52375056,
+  "gameSha256": "d957d9a7600d2ffe6b46d94776bae5dbd4b5163e28c739b636ee02701feda7b8",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.2.0"
 }

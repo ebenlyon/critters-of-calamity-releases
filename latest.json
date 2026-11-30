@@ -1,9 +1,9 @@
 {
-  "version": "0.4.2",
-  "notes": "Carnivorous Queen rework: Rage is now Voracity (start with 6, +5 and +2 Authority per evolution), cheaper abilities, Ensnare and Law of Nature worth 2 Authority, no Hidden, no Exile, Larvae 0/0/1, Swarm once per turn, Chrysalis on any forest tile, no unearthing, and a new upright mantis model. Penguins 0/1/1, Igloo 2, Glacier Tiles 12, Iceberg Walls 16, Glacier looting 1-3 Stone 4-6 Gold, and a 2-tile setup gap around the Penguins. Forest Clearing lets you choose your resources, Horde chooses Burrow upkeep, Multiply targets any tile, Rummage swarms fixed, Ignite before Fire Tiles resolve. Minimizable Activity box, selected tile starts minimized, unit clicks list current abilities, green tile highlights fixed, and a new tutorial that covers every mechanic.",
-  "game": "builds/0.4.2/CrittersOfCalamity-win64.zip",
-  "gameSize": 52299462,
-  "gameSha256": "2d443ca21da6701f2c88389c5db7362a0b3f3c4156df7dd78ce8569b7430fc97",
+  "version": "0.4.3",
+  "notes": "Big rules update. Carnivorous Queen: Ensnared units can be freed by their old owner and hatch into Larvae; Recruit places Larvae; mutation changes. Squirrels: fire always spreads, burns over leaves, Oil Tokens (renamed Tar Pits) let fire go anywhere, Pyromaniac 2/0/2. Curly Tail: War Axe free battle, new Strategic Retreat, Momentum Authority per win. Penguins: Blizzard and Frozen removed, Cold Shoulder per push, taller Snowfall tokens. Goat Cabal, Capybara, Horde, Papacy, Tanuki and Necromouser changes, new stats, a demon summoning list, a Burned Area drawer, piece pictures in unit details, and a Rulebook button in launcher 1.3.0. See the patch notes in game for everything.",
+  "game": "builds/0.4.3/CrittersOfCalamity-win64.zip",
+  "gameSize": 52358308,
+  "gameSha256": "177d08b436a2fc57b40d42ac0b10c4fb7a2e0c32b457977930fc92c1c5dee1eb",
   "launcher": "launcher/Launcher.exe",
-  "launcherVersion": "1.2.0"
+  "launcherVersion": "1.3.0"
 }

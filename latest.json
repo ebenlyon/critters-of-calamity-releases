@@ -1,9 +1,9 @@
 {
-  "version": "0.4.4",
-  "notes": "Learning-the-game update. The turn order is now dealt as face-down cards instead of dice, and factions are picked in reverse turn order from a gallery. A goal screen at the start explains the race to 30 Authority and how each faction scores. A turn tracker at the top shows whose turn it is, their faction, the 4 phases and Main actions left. The Excavation Area, Relic Deck and Burned Area now sit on the table past the ocean (click them). Hand cards look like real cards, crafted cards sit in their own gold row. My Faction shows your objective and plan, and the Rulebook opens on your faction with a How to Play section. Protected buildings explain why. Leave Game moved to Settings, with a players list. Ignite removed: fire spreads to forest tiles, or any tile with an Oil Token. Bigger HUD text.",
-  "game": "builds/0.4.4/CrittersOfCalamity-win64.zip",
-  "gameSize": 52372967,
-  "gameSha256": "04a1fb5ef4f4e74937a8a31b92719c4091303ac2618a1c351e697ed16445de2a",
+  "version": "0.4.5",
+  "notes": "Illustrated relic cards. All 18 relic cards now have their own art: in your hand, in the gold-framed crafted row, in the big hover preview, in the Excavation card window, and lying face up in the Excavation Area on the table.",
+  "game": "builds/0.4.5/CrittersOfCalamity-win64.zip",
+  "gameSize": 60570401,
+  "gameSha256": "72df6319c3f00141888c28136ab481275f54dc8739b4a9164c29b2e95170120e",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

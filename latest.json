@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
-  "notes": "Ruins makeover. The interface is carved stone, bronze and parchment to match the relic cards, popups can be dragged, and the table has a carved Excavation Area, a Discarded pile you can click and a Burned Area. New layout: Turn Guide on the left, an Objective box and one Activity log on the right, and a red End Turn button. Smaller 77-tile map. Crafted cards now sit in your hand and count toward a 6-card limit. Clearer End phase report, red reasons for illegal moves, a much shorter rulebook with one page per faction, and the host can save and resume games.",
-  "game": "builds/0.5.0/CrittersOfCalamity-win64.zip",
-  "gameSize": 60883418,
-  "gameSha256": "d15ba2dba5142f3e0e27bc607314e6b833ee863df4a060abae578fc3a9d066e7",
+  "version": "0.5.1",
+  "notes": "Balance and clarity pass. Glacier Kingdom: Penguins 0/0/1 with a stronger Huddle, a cheaper Frozen Harbor that can go on the sea (outer ring), and a new Set Sail ability for 1 or 2 Authority. Carnivorous Queen: moves 2 forest tiles, Recruit lays Eggs, reworked Verdant Voracity and Law of Nature. Squirrels: fires burn out after 2 rounds, put out for 1 Stone, no Forest Fire scoring. Necromouser, Capybara and Goat Cabal tweaks. Everyone: a 6-card resource cap at all times, battle prompts show the rolls and damage, and you can click faction tiles to read them.",
+  "game": "builds/0.5.1/CrittersOfCalamity-win64.zip",
+  "gameSize": 60865914,
+  "gameSha256": "2b74932f8eed21cf6b2d39c72bab7a6efe39caba541cd07e53b7f1a29b165246",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

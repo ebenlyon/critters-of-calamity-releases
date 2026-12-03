@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
-  "notes": "Balance and clarity pass. Glacier Kingdom: Penguins 0/0/1 with a stronger Huddle, a cheaper Frozen Harbor that can go on the sea (outer ring), and a new Set Sail ability for 1 or 2 Authority. Carnivorous Queen: moves 2 forest tiles, Recruit lays Eggs, reworked Verdant Voracity and Law of Nature. Squirrels: fires burn out after 2 rounds, put out for 1 Stone, no Forest Fire scoring. Necromouser, Capybara and Goat Cabal tweaks. Everyone: a 6-card resource cap at all times, battle prompts show the rolls and damage, and you can click faction tiles to read them.",
-  "game": "builds/0.5.1/CrittersOfCalamity-win64.zip",
-  "gameSize": 60865914,
-  "gameSha256": "2b74932f8eed21cf6b2d39c72bab7a6efe39caba541cd07e53b7f1a29b165246",
+  "version": "0.5.2",
+  "notes": "Deep Sea Fishing replaces Set Sail: a Penguin on the Frozen Harbor's tile brings back 1 or 2 Authority. A Chrysalis must be at least 2 tiles from enemy units, only the Queen herself moves 2 forest tiles (Larvae move 1), and the Marble Aqueduct can't be crafted unless you have something to discard.",
+  "game": "builds/0.5.2/CrittersOfCalamity-win64.zip",
+  "gameSize": 60866486,
+  "gameSha256": "4c65098bb96b8b75b83a501c01c270ca1fe1e96896c6ed5d59b96176a4c4298f",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

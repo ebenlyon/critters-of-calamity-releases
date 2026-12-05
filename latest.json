@@ -1,9 +1,9 @@
 {
-  "version": "0.5.3",
-  "notes": "New overgrown relic look: carved sandstone-and-bronze frames around flat dark panels, moss on the big windows, and no more grainy texture behind text. Body text uses Alegreya Sans, a sturdier, easier-to-read font, and text no longer shrinks below its intended size.",
-  "game": "builds/0.5.3/CrittersOfCalamity-win64.zip",
-  "gameSize": 61092464,
-  "gameSha256": "e9da20600a96a686faa0ef12c30bdb62b3166cc9494f0095386b1241cca88065",
+  "version": "0.6.0",
+  "notes": "Brand new game interface. A Civ-style top bar shows your crest, resources, Authority track and turn; a phase tracker sits below it; your hand fans out when you hover it; and a big End Turn button lives bottom-right. Events pop up as dismissable notifications on the right. New screens for your faction board (slides in from the left), relic crafting, the lobby and faction pick, battle results and the final scoreboard. New fonts (Fraunces, Bricolage Grotesque, JetBrains Mono) and a moss, relic gold and sandstone look. Faction difficulty ratings in the lobby are early estimates.",
+  "game": "builds/0.6.0/CrittersOfCalamity-win64.zip",
+  "gameSize": 61463181,
+  "gameSha256": "a0171531e58f104596fac6b464f0a60aafc04afa3617da3f9776c48bd492810e",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

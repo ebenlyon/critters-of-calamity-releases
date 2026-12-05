@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3",
-  "notes": "Rule changes and fixes. Scampering replaces Rustling in the Trees and Running Amok: once per Main phase, place a random Fallen Leaves tile on a forest tile with a Tanuki or the Band of Troublemakers. Tanuki setup: the Shrine tile starts with a Fallen Leaves tile, nobody else sets up within 2 tiles of the Shrine, and Coins never go on tiles with enemy pieces. Glacier Kingdom sets up on 2 adjacent tiles with 2 Penguins each and the Igloo on one, and has 14 Glacier Tiles. Law of Nature eats a Larvae or an Ensnared. Forest Clearing needs enough left over after its cost to pay 1 Wood or 1 Stone for its effect. Spent Charcoal returns to the supply, so Squirrels can loot properly again. The Relics page opens above everything and previews cards on hover, the battle popup stays until you close it, the Authority track shows who is who on hover, unit portraits are closer up with contrasting backgrounds, and cut-off descriptions now fit their text.",
-  "game": "builds/0.6.3/CrittersOfCalamity-win64.zip",
-  "gameSize": 61739856,
-  "gameSha256": "a94968ccda2db8732062331a07be02a937991ba18563d5b197f937309261452b",
+  "version": "0.6.4",
+  "notes": "New: the top bar shows every other player's crest with their resource and relic counts; hover for details, click for their faction board. Briared Flower: Thorned Seeds are now Thorned Saplings, Propagation plants Thorn Seed Tokens, and Bloom Forth turns 2 of them into a second Blooming Briar with 3 Thorns (each Briar has its own Thorns). Thistle Barrage lets the hit player choose which units take the damage, and Sun Eater lets you pick what to pay. Rules: Forest Clearing costs 1 Wood or 1 Stone and gives 1 Wood and 1 Stone; Statue of the Goddess costs 1 Stone and 1 Gold; destroying a flipped Trap leaf gives 1 Authority; Emperor Penguin is 0/2/3; Slip and Slide goes any distance in a straight line and bumps enemies; a Level 3 snowfall is a Snowman and building one gives 1 Authority; The Midian costs 2 Purged and 1 relic card, his binding purges a Goat on his tile, and All Turns to Gold changes 1 Wood or Stone into Gold; Royal Decree is a reusable Main action. Fixes: looting always gives something and tells you what; when the resource deck runs out the burned resources are shuffled back in. Interface: Relics page preview pane, one Settings window behind a gear button, a clearer goal popup, gold Loot and blue Recruit buttons, Purgatory and Dead units boxes, shorter hovers with full details on click, Iceberg Wall hover, and a new Band of Troublemakers float. Renamed: resource, Invocation Token, read the Grimoire.",
+  "game": "builds/0.6.4/CrittersOfCalamity-win64.zip",
+  "gameSize": 62130048,
+  "gameSha256": "2803921c03fdbff3c5347ef4413924ab54244a1ea449d238656025614b444fb5",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "0.6.1",
-  "notes": "Every screen now matches the relic page: carved sandstone frames, stone and moss buttons, and the new fonts on the title screen, menus and in-game windows. Faction crests and the Authority track show each faction's main special unit (Faust for the Goat Cabal). New Take back button next to End phase: undo your last action this turn if it didn't roll dice, draw or reveal a card, or end a phase. Online games now open a waiting room where players show up as they join and press Ready before the host starts and factions are picked. The Meters tab shows fill bars that update live and only appears for factions with meters. Removed the tile hover popup and the turn order paragraph from the Goal popup.",
-  "game": "builds/0.6.1/CrittersOfCalamity-win64.zip",
-  "gameSize": 61696402,
-  "gameSha256": "2ee460d20bd6cc9b8dfbb6ca86caf8aae03228658d0418a66c9e1377b472d5bd",
+  "version": "0.6.2",
+  "notes": "Balance and rule changes. Riverkeeper is now 3/4/2 and loses Hospitality; Customary Greeting gives at most 1 Authority per turn. King of the Millions is 0/0/2, the Lord of War has 3 HP, and the Catapult lets you choose to launch 1, 2 or 3 units. Squirrels: basic Squirrels no longer place Oil; the Pyromaniac's Oil Spill (1 Charcoal) puts Oil next to him, and any oiled tile (ruins, streams and faction tiles too) can catch fire. Oil no longer adds damage or slows movement. Fire Tiles spread only once but still burn twice, and units driven onto a Fire, forest or ruin tile take 1 HP. Crafting an Acorn Firestarter uses your whole Excavation phase. Burning a relic that costs Gold gives the Squirrels 1 Authority. The Frozen Harbor is now crafted next to the Igloo. Silver Spoon no longer gives Authority. Law of Nature can eat an Ensnared. Momentum's +1 HP now only goes to Curly Tail. Miasma Tiles are always faceup. Updated difficulty: Curly Tail 2, Papacy 1, Tanukis 1, Capybara 2.",
+  "game": "builds/0.6.2/CrittersOfCalamity-win64.zip",
+  "gameSize": 61696617,
+  "gameSha256": "d0075ccbca6b1cd488211c57ad9ed99931c77c57c102778ee683a3748a87cc51",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

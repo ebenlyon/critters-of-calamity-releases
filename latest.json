@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
-  "notes": "Brand new game interface. A Civ-style top bar shows your crest, resources, Authority track and turn; a phase tracker sits below it; your hand fans out when you hover it; and a big End Turn button lives bottom-right. Events pop up as dismissable notifications on the right. New screens for your faction board (slides in from the left), relic crafting, the lobby and faction pick, battle results and the final scoreboard. New fonts (Fraunces, Bricolage Grotesque, JetBrains Mono) and a moss, relic gold and sandstone look. Faction difficulty ratings in the lobby are early estimates.",
-  "game": "builds/0.6.0/CrittersOfCalamity-win64.zip",
-  "gameSize": 61463181,
-  "gameSha256": "a0171531e58f104596fac6b464f0a60aafc04afa3617da3f9776c48bd492810e",
+  "version": "0.6.1",
+  "notes": "Every screen now matches the relic page: carved sandstone frames, stone and moss buttons, and the new fonts on the title screen, menus and in-game windows. Faction crests and the Authority track show each faction's main special unit (Faust for the Goat Cabal). New Take back button next to End phase: undo your last action this turn if it didn't roll dice, draw or reveal a card, or end a phase. Online games now open a waiting room where players show up as they join and press Ready before the host starts and factions are picked. The Meters tab shows fill bars that update live and only appears for factions with meters. Removed the tile hover popup and the turn order paragraph from the Goal popup.",
+  "game": "builds/0.6.1/CrittersOfCalamity-win64.zip",
+  "gameSize": 61696402,
+  "gameSha256": "2ee460d20bd6cc9b8dfbb6ca86caf8aae03228658d0418a66c9e1377b472d5bd",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

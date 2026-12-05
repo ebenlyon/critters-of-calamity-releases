@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2",
-  "notes": "Balance and rule changes. Riverkeeper is now 3/4/2 and loses Hospitality; Customary Greeting gives at most 1 Authority per turn. King of the Millions is 0/0/2, the Lord of War has 3 HP, and the Catapult lets you choose to launch 1, 2 or 3 units. Squirrels: basic Squirrels no longer place Oil; the Pyromaniac's Oil Spill (1 Charcoal) puts Oil next to him, and any oiled tile (ruins, streams and faction tiles too) can catch fire. Oil no longer adds damage or slows movement. Fire Tiles spread only once but still burn twice, and units driven onto a Fire, forest or ruin tile take 1 HP. Crafting an Acorn Firestarter uses your whole Excavation phase. Burning a relic that costs Gold gives the Squirrels 1 Authority. The Frozen Harbor is now crafted next to the Igloo. Silver Spoon no longer gives Authority. Law of Nature can eat an Ensnared. Momentum's +1 HP now only goes to Curly Tail. Miasma Tiles are always faceup. Updated difficulty: Curly Tail 2, Papacy 1, Tanukis 1, Capybara 2.",
-  "game": "builds/0.6.2/CrittersOfCalamity-win64.zip",
-  "gameSize": 61696617,
-  "gameSha256": "d0075ccbca6b1cd488211c57ad9ed99931c77c57c102778ee683a3748a87cc51",
+  "version": "0.6.3",
+  "notes": "Rule changes and fixes. Scampering replaces Rustling in the Trees and Running Amok: once per Main phase, place a random Fallen Leaves tile on a forest tile with a Tanuki or the Band of Troublemakers. Tanuki setup: the Shrine tile starts with a Fallen Leaves tile, nobody else sets up within 2 tiles of the Shrine, and Coins never go on tiles with enemy pieces. Glacier Kingdom sets up on 2 adjacent tiles with 2 Penguins each and the Igloo on one, and has 14 Glacier Tiles. Law of Nature eats a Larvae or an Ensnared. Forest Clearing needs enough left over after its cost to pay 1 Wood or 1 Stone for its effect. Spent Charcoal returns to the supply, so Squirrels can loot properly again. The Relics page opens above everything and previews cards on hover, the battle popup stays until you close it, the Authority track shows who is who on hover, unit portraits are closer up with contrasting backgrounds, and cut-off descriptions now fit their text.",
+  "game": "builds/0.6.3/CrittersOfCalamity-win64.zip",
+  "gameSize": 61739856,
+  "gameSha256": "a94968ccda2db8732062331a07be02a937991ba18563d5b197f937309261452b",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

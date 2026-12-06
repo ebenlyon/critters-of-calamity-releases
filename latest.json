@@ -1,9 +1,9 @@
 {
-  "version": "0.6.6",
-  "notes": "Forest Clearing: when you hold both Wood and Stone, you now choose which one pays its cost, then gain 1 Wood and 1 Stone.",
-  "game": "builds/0.6.6/CrittersOfCalamity-win64.zip",
-  "gameSize": 62104191,
-  "gameSha256": "2bdafec0a1894ff4b48ed4ff92b36512aef1575bb0cf255f3cd4a8ec3d12521d",
+  "version": "0.6.7",
+  "notes": "New: crafting and disassembling relics play a card animation. Picking a faction now takes a Lock in. Actions that don't need a board click (unearth, assemble, disassemble, recruit, abilities without a target) ask you to confirm, and a double click can no longer end two phases. Rules: the resource deck is 64 cards (24 Wood, 24 Stone, 16 Gold); if the deck can't supply a resource, the burned resources are shuffled back in, and you can't disassemble when the deck is empty. Interface: the Turn Guide explains what looting each tile gives, the Objective is in bullet points, abilities show whether they are a free action, and Fire Tiles show how many times they have burned.",
+  "game": "builds/0.6.7/CrittersOfCalamity-win64.zip",
+  "gameSize": 62110421,
+  "gameSha256": "33b675203b4ee6b92f27f62afe41a952e7efdf48009537c7a7f3c81aa961dca0",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

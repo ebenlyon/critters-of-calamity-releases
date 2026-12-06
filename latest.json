@@ -1,9 +1,9 @@
 {
-  "version": "0.6.8",
-  "notes": "Rules: you can loot past 6 resources and hold extra relic cards during your turn; in your End phase you choose what to put back. Iron Halberd, Overgrown Wall and Political Treatise roll a six-sided die. Goat Cabal: Faust, Serpentine Sovereign, Lord of War and Horned Beast lose 1 Authority when unbound; the Sovereign and Lord of War bind for 1 Gold, the Horned Beast for 2 Gold; an unbound Midian rolls 1-3 lose 1 Gold, 4-6 lose 1 Authority. Necromouser: the Brute costs 3 Dead; Shield and Sword cost 1 Stone 1 Gold, Leather Boots 1 Wood, Ring of Favor 1 Wood 1 Gold. Briared Flower: Propagation costs 1 Wood, Bursting Into Bloom needs an enemy on the sapling's tile, and plants only move onto forest. Horde: On the Search for Food gives at most 1 Authority a turn. Capybara Trader: Mellow, he deals no damage back when attacked. Interface: hovering a hand card shows it full size, crafted cards have a light green look, top bar crests no longer show numbers, Miasma tiles have a description, Acorn Firestarters have card art, Royal Decree turns its tile black, used Excavation actions grey out their cards, HP orbs sit above tall models, and the Emperor Penguin lost his red mantle.",
-  "game": "builds/0.6.8/CrittersOfCalamity-win64.zip",
-  "gameSize": 62478575,
-  "gameSha256": "0aca371460f00f57b0156ae9c69048301c513067105c01aa0e033a5a0833652f",
+  "version": "0.6.9",
+  "notes": "Rules: a comeback costs 1 Wood and 1 Stone for every faction (the Papacy rebuilds its Citadel for the same), and using a Traded Good's effect gives 1 Authority. Glacier Kingdom: Slip and Slide lets you choose how many Penguins slide, Cascade never pushes your own Penguins, Iceberg Walls cost 1 Stone, and Deep Sea Fishing gives 1 Authority. Briared Flower: Bursting Into Bloom uses a Main phase action and Furious Lashing reaches 1 tile. Carnivorous Queen: Nesting is once per turn; Law of Nature eats only Larvae and gives 1 Voracity; Scaphism costs 1 Voracity and 1 action to remove an Ensnared or Larvae for +1 Defense and 1 Authority; Thoracic Hinges gives 1 Authority; Carapace gives 2 Authority when drafted; a Chrysalis deals no damage back. Interface: crafted cards keep only the green outline, the opponent crests on the top bar no longer overlap or flicker, Round and Turn sit next to your name, and the Golden War Axe is shown as a free action.",
+  "game": "builds/0.6.9/CrittersOfCalamity-win64.zip",
+  "gameSize": 62479545,
+  "gameSha256": "4cd3d464aa5926e0cb61f3cd32cf3657a517b172e7c35ba315921ae64821e940",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "0.6.9",
-  "notes": "Rules: a comeback costs 1 Wood and 1 Stone for every faction (the Papacy rebuilds its Citadel for the same), and using a Traded Good's effect gives 1 Authority. Glacier Kingdom: Slip and Slide lets you choose how many Penguins slide, Cascade never pushes your own Penguins, Iceberg Walls cost 1 Stone, and Deep Sea Fishing gives 1 Authority. Briared Flower: Bursting Into Bloom uses a Main phase action and Furious Lashing reaches 1 tile. Carnivorous Queen: Nesting is once per turn; Law of Nature eats only Larvae and gives 1 Voracity; Scaphism costs 1 Voracity and 1 action to remove an Ensnared or Larvae for +1 Defense and 1 Authority; Thoracic Hinges gives 1 Authority; Carapace gives 2 Authority when drafted; a Chrysalis deals no damage back. Interface: crafted cards keep only the green outline, the opponent crests on the top bar no longer overlap or flicker, Round and Turn sit next to your name, and the Golden War Axe is shown as a free action.",
-  "game": "builds/0.6.9/CrittersOfCalamity-win64.zip",
-  "gameSize": 62479545,
-  "gameSha256": "4cd3d464aa5926e0cb61f3cd32cf3657a517b172e7c35ba315921ae64821e940",
+  "version": "0.7.0",
+  "notes": "Rules: no faction can build on a tile with an enemy unit, and only the Firestarting Squirrels can ever hold Charcoal. War Horn: discard in your Main phase for 1 free Move action. Horde: Plague: Tribute gives the Horde 2 Authority. Curly Tail: Momentum Level 2 unlocks Pillage (draw 1 resource after each win). Squirrels: the Pyromaniac costs 1 Gold and 1 Charcoal; Glacier Tiles next to their Fire Tiles melt in their Draw phase. Briared Flower: Bursting Into Bloom lets the hit player choose which unit takes the damage. Necromouser: starts with 2 Dead and awakens with 2 Skeletons on a tile next to the fallen unit (you pick); Leather Boots give +1 tile to every unit leaving the Brute's tile; the Anankian Helmet takes 1 HP off a battle once per game. Goat Cabal: All Turns to Gold gives 1 free Gold each Main phase; 1 Effigy per tile; the Lord of War's Fear gives enemies on his tile -1 Defense; the Horned Beast's Subservience options are reworked and the active restriction shows in the Turn Guide and hover cards. Carnivorous Queen: sets up 3+ tiles from other units, and others keep 2 tiles from her. Interface: opponent hover cards sit above the side panels, and the Objective, Activity and Crusade panels no longer clip their text.",
+  "game": "builds/0.7.0/CrittersOfCalamity-win64.zip",
+  "gameSize": 62446545,
+  "gameSha256": "8b6bd365be50df2269c706bbd993d76679f728931855e0d09408bde63df00a53",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

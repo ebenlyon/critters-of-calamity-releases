@@ -1,9 +1,9 @@
 {
-  "version": "0.7.0",
-  "notes": "Rules: no faction can build on a tile with an enemy unit, and only the Firestarting Squirrels can ever hold Charcoal. War Horn: discard in your Main phase for 1 free Move action. Horde: Plague: Tribute gives the Horde 2 Authority. Curly Tail: Momentum Level 2 unlocks Pillage (draw 1 resource after each win). Squirrels: the Pyromaniac costs 1 Gold and 1 Charcoal; Glacier Tiles next to their Fire Tiles melt in their Draw phase. Briared Flower: Bursting Into Bloom lets the hit player choose which unit takes the damage. Necromouser: starts with 2 Dead and awakens with 2 Skeletons on a tile next to the fallen unit (you pick); Leather Boots give +1 tile to every unit leaving the Brute's tile; the Anankian Helmet takes 1 HP off a battle once per game. Goat Cabal: All Turns to Gold gives 1 free Gold each Main phase; 1 Effigy per tile; the Lord of War's Fear gives enemies on his tile -1 Defense; the Horned Beast's Subservience options are reworked and the active restriction shows in the Turn Guide and hover cards. Carnivorous Queen: sets up 3+ tiles from other units, and others keep 2 tiles from her. Interface: opponent hover cards sit above the side panels, and the Objective, Activity and Crusade panels no longer clip their text.",
-  "game": "builds/0.7.0/CrittersOfCalamity-win64.zip",
-  "gameSize": 62446545,
-  "gameSha256": "8b6bd365be50df2269c706bbd993d76679f728931855e0d09408bde63df00a53",
+  "version": "0.7.1",
+  "notes": "Firestarting Squirrels: Flames of War gives 1 Authority per 1 HP of fire damage to enemy units (still up to 4 per End phase), and the Pyromaniac costs 1 Stone and 1 Charcoal. Necromouser: Cowardice no longer costs any Authority when he flees at 0 HP. Goat Cabal: hovering a demon in the Turn Guide's summoning list shows its Binding and its Unbound penalty. Interface: the Loot hover lists only the tiles in your game, the Objective box grows to fit all of its text, and rule text is corrected in several places (no building on enemy-unit tiles, the Brute costs 3 Dead, Furious Lashing reaches 1 tile).",
+  "game": "builds/0.7.1/CrittersOfCalamity-win64.zip",
+  "gameSize": 62447510,
+  "gameSha256": "a74284d2d5ed2bf1e19d1ab3ec165db947b2d96391e59b6617f47b8eacfec492",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

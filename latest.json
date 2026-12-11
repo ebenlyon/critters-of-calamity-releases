@@ -1,9 +1,9 @@
 {
-  "version": "0.7.1",
-  "notes": "Firestarting Squirrels: Flames of War gives 1 Authority per 1 HP of fire damage to enemy units (still up to 4 per End phase), and the Pyromaniac costs 1 Stone and 1 Charcoal. Necromouser: Cowardice no longer costs any Authority when he flees at 0 HP. Goat Cabal: hovering a demon in the Turn Guide's summoning list shows its Binding and its Unbound penalty. Interface: the Loot hover lists only the tiles in your game, the Objective box grows to fit all of its text, and rule text is corrected in several places (no building on enemy-unit tiles, the Brute costs 3 Dead, Furious Lashing reaches 1 tile).",
-  "game": "builds/0.7.1/CrittersOfCalamity-win64.zip",
-  "gameSize": 62447510,
-  "gameSha256": "a74284d2d5ed2bf1e19d1ab3ec165db947b2d96391e59b6617f47b8eacfec492",
+  "version": "0.7.2",
+  "notes": "New relic cards: Forbidden Jar (place one of your faction's unique tiles) and Windmill (remove another faction's unique tile near your units). Rules: Plague is mandatory, Arise is once per turn, the Briar's plants only go on forest or Fallen Leaves tiles, Pillage unlocks at Momentum 1 for 1 resource, the Chariot needs a building to recruit at, each demon's first summoning gives 2 Authority, Capybara guests no longer block looting or Wallows, Disruption works 3 times per game, Cold Shoulder counts tokens, and setup never crowds a player next to someone's exclusion zone. Interface: music removed; the Tanukis see a red stake on facedown Trap Leaves and a yellow coin on Prank Leaves; every scrolling panel shows a scroll bar; abilities that work on other players' turns are listed on the units, on each faction page, and pop up when they happen; taking back a move keeps your camera; battle prompts such as Brass Shield always come back until answered; Copper Figurine shows its odds, Dredge shows each stall card, and the Royal Decree and flipped leaves explain themselves on hover.",
+  "game": "builds/0.7.2/CrittersOfCalamity-win64.zip",
+  "gameSize": 61978482,
+  "gameSha256": "2d530d798b9c7d790c8065325206132fc7f31f32e58a40145f19eb0c29fe78f6",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

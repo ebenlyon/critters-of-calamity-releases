@@ -1,9 +1,9 @@
 {
-  "version": "0.7.3",
-  "notes": "Rules: Taunt only pulls basic units. Arise can raise a Skeleton on a Miasma tile or the Necromouser's tile. The Squirrels must set up at least 4 tiles from other units, and no one can set up within 4 tiles of them. Scaphism gives 2 Voracity instead of Defense. Law of Nature gives 2 Voracity. Cascade pushes every token, Eggs included. Overgrown Wall costs 1 Stone. Flames of War caps at 3 Authority per turn. Rejuvenate costs 1 Gold. Faust no longer costs Stone. Clay Edict affects all your units on the tile. Thistle's Clear Structures costs 1 resource and gives 1 extra Authority. Interface: Broken Pickaxe and every other choice list show the card when you hover an option, and any effect that rolls a die (looting, Overgrown Wall, Iron Halberd, Political Treatise, Copper Figurine, Greed, the Midian and more) now shows the roll on screen.",
-  "game": "builds/0.7.3/CrittersOfCalamity-win64.zip",
-  "gameSize": 61977474,
-  "gameSha256": "7218be2cd4906af774500425d9189dd9d2d0876f955ed422c822e7401b8c7418",
+  "version": "0.7.4",
+  "notes": "Board animations, so you can follow what everyone else is doing: units hop from tile to tile when they move (pushes and pulls too), recruits step out of their building, summoned units pop in, looting chops down a tree, digs up a chest or fishes out a resource and shows what was found, and after a battle's dice and result both sides lunge at each other before the fallen tip over and vanish. Every unit model now has a skeleton, so the critters waddle, swing, flinch and cheer. Settings has a new Board animations row (Off, Fast, Normal, Slow).",
+  "game": "builds/0.7.4/CrittersOfCalamity-win64.zip",
+  "gameSize": 69251129,
+  "gameSha256": "cd9be984b845000d86dd2b5f70701bca8e0f64b1fbeb85c3de03f845c214a548",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

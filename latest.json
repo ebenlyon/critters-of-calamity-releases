@@ -1,9 +1,9 @@
 {
-  "version": "0.7.9",
-  "notes": "Every faction's ability buttons now show in its own color. The Squirrels are red, and the Goat Cabal's color (and the Goats' cloaks) is the Horned Beast's dark red. New Tanuki icon. Goats start with 3 Authority. Forbidden Jar can place your unique tile on any tile, even over another faction's unique tile. Windmill costs 1 Wood and reaches 3 tiles. War Horn's free Move can be used even with no Main phase actions left. Scaphism costs 1 Main phase action (no Voracity). Cowardice lets the Necromouser player pick the tile he flees to.",
-  "game": "builds/0.7.9/CrittersOfCalamity-win64.zip",
-  "gameSize": 68946350,
-  "gameSha256": "b3a2a35a69b67b73288752f108d18d3dd8672337d58d21cc33748f36a1b907d6",
+  "version": "0.8.0",
+  "notes": "New Blooming Briar and Thorned Sapling models and a stone Bunker. Curly Tail's Supply Lines are now forest tiles. Miasma Tiles replace the tile they cover, anyone can loot them (1 Wood, Stone or Gold at random), and the Necromouser has 9. Snowfall: 1 token of each level; pick Snowfall or Avalanche each Draw phase. Windmill and Hallowed Ground need a legal target (Hallowed Ground never hits your own units). New disassembles: Underground Passage 1 Wood or 1 Stone, Chariot 1 Wood and 1 Stone, Marble Aqueduct 1 Stone. Invocation costs no Gold; Summoning Circle costs 1 Wood and 1 Stone. Squirrels match the Fire Tile color. No supply can go below 0. The damage picker always shows each unit's HP. Restyled Crusade panel.",
+  "game": "builds/0.8.0/CrittersOfCalamity-win64.zip",
+  "gameSize": 69619335,
+  "gameSha256": "d6c8e29443e900b95bf9a7415993f99ce3047651f3b97ef23188ae9117ad245e",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

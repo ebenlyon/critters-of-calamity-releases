@@ -1,9 +1,9 @@
 {
-  "version": "0.7.2",
-  "notes": "New relic cards: Forbidden Jar (place one of your faction's unique tiles) and Windmill (remove another faction's unique tile near your units). Rules: Plague is mandatory, Arise is once per turn, the Briar's plants only go on forest or Fallen Leaves tiles, Pillage unlocks at Momentum 1 for 1 resource, the Chariot needs a building to recruit at, each demon's first summoning gives 2 Authority, Capybara guests no longer block looting or Wallows, Disruption works 3 times per game, Cold Shoulder counts tokens, and setup never crowds a player next to someone's exclusion zone. Interface: music removed; the Tanukis see a red stake on facedown Trap Leaves and a yellow coin on Prank Leaves; every scrolling panel shows a scroll bar; abilities that work on other players' turns are listed on the units, on each faction page, and pop up when they happen; taking back a move keeps your camera; battle prompts such as Brass Shield always come back until answered; Copper Figurine shows its odds, Dredge shows each stall card, and the Royal Decree and flipped leaves explain themselves on hover.",
-  "game": "builds/0.7.2/CrittersOfCalamity-win64.zip",
-  "gameSize": 61978482,
-  "gameSha256": "2d530d798b9c7d790c8065325206132fc7f31f32e58a40145f19eb0c29fe78f6",
+  "version": "0.7.3",
+  "notes": "Rules: Taunt only pulls basic units. Arise can raise a Skeleton on a Miasma tile or the Necromouser's tile. The Squirrels must set up at least 4 tiles from other units, and no one can set up within 4 tiles of them. Scaphism gives 2 Voracity instead of Defense. Law of Nature gives 2 Voracity. Cascade pushes every token, Eggs included. Overgrown Wall costs 1 Stone. Flames of War caps at 3 Authority per turn. Rejuvenate costs 1 Gold. Faust no longer costs Stone. Clay Edict affects all your units on the tile. Thistle's Clear Structures costs 1 resource and gives 1 extra Authority. Interface: Broken Pickaxe and every other choice list show the card when you hover an option, and any effect that rolls a die (looting, Overgrown Wall, Iron Halberd, Political Treatise, Copper Figurine, Greed, the Midian and more) now shows the roll on screen.",
+  "game": "builds/0.7.3/CrittersOfCalamity-win64.zip",
+  "gameSize": 61977474,
+  "gameSha256": "7218be2cd4906af774500425d9189dd9d2d0876f955ed422c822e7401b8c7418",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

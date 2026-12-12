@@ -1,9 +1,9 @@
 {
-  "version": "0.7.7",
-  "notes": "Squirrels are orange now, and every faction's Turn Guide abilities are shown in that faction's own color. Necro-mouser: Miasma Tiles can be set up anywhere, even near the Citadel (just not on it), and there is no limit on how many special units Necromancy summons. Horse Hair Brush is used in the Excavation phase. Buying a Traded Good no longer gives the buyer 1 Authority (the Capybaras still gain 1, and the buyer still gains 1 when using the card). Ceremonial Bow and Arrow costs 1 Wood. Faction boards updated to match.",
-  "game": "builds/0.7.7/CrittersOfCalamity-win64.zip",
-  "gameSize": 69245223,
-  "gameSha256": "7cc2bfbe699d9fcf8435c0ab565460b06acf29ee5f8a2fa71f84f2c9a9cdc1c8",
+  "version": "0.7.8",
+  "notes": "New models: the Horde of the Millions are round fluffy bunnies (King of the Millions wears a gold crown), A Band of Troublemakers is three tanukis climbing over each other, and the Horned Lord of War has a one-eyed mask, a great curved horn and two long curved blades. The Goat's hood now matches its robe. Blooming Briar's buttons and faction color are now pink.",
+  "game": "builds/0.7.8/CrittersOfCalamity-win64.zip",
+  "gameSize": 68929429,
+  "gameSha256": "8a6721afabd63e5bb14254e6b5322f6681bd1875714269cfb2d7e7d225a036d8",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "0.7.4",
-  "notes": "Board animations, so you can follow what everyone else is doing: units hop from tile to tile when they move (pushes and pulls too), recruits step out of their building, summoned units pop in, looting chops down a tree, digs up a chest or fishes out a resource and shows what was found, and after a battle's dice and result both sides lunge at each other before the fallen tip over and vanish. Every unit model now has a skeleton, so the critters waddle, swing, flinch and cheer. Settings has a new Board animations row (Off, Fast, Normal, Slow).",
-  "game": "builds/0.7.4/CrittersOfCalamity-win64.zip",
-  "gameSize": 69251129,
-  "gameSha256": "cd9be984b845000d86dd2b5f70701bca8e0f64b1fbeb85c3de03f845c214a548",
+  "version": "0.7.5",
+  "notes": "Units face the right way again: toward the camera at rest, and toward where they walk, fight, chop, dig or fish. Looting no longer shows a dice popup; the board shows the dig or the catch instead. Battles now play in order: the dice roll and stay on screen while the units lunge at each other, then the battle math and any effects that change a roll, then the damage, with the fallen tipping over before the result screen.",
+  "game": "builds/0.7.5/CrittersOfCalamity-win64.zip",
+  "gameSize": 69252428,
+  "gameSha256": "dd7e75cb9e44a74dd850572cd8afff63c7fb4d6ae23a2682410832800aa60e4b",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

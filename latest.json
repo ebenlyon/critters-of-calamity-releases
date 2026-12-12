@@ -1,9 +1,9 @@
 {
-  "version": "0.7.8",
-  "notes": "New models: the Horde of the Millions are round fluffy bunnies (King of the Millions wears a gold crown), A Band of Troublemakers is three tanukis climbing over each other, and the Horned Lord of War has a one-eyed mask, a great curved horn and two long curved blades. The Goat's hood now matches its robe. Blooming Briar's buttons and faction color are now pink.",
-  "game": "builds/0.7.8/CrittersOfCalamity-win64.zip",
-  "gameSize": 68929429,
-  "gameSha256": "8a6721afabd63e5bb14254e6b5322f6681bd1875714269cfb2d7e7d225a036d8",
+  "version": "0.7.9",
+  "notes": "Every faction's ability buttons now show in its own color. The Squirrels are red, and the Goat Cabal's color (and the Goats' cloaks) is the Horned Beast's dark red. New Tanuki icon. Goats start with 3 Authority. Forbidden Jar can place your unique tile on any tile, even over another faction's unique tile. Windmill costs 1 Wood and reaches 3 tiles. War Horn's free Move can be used even with no Main phase actions left. Scaphism costs 1 Main phase action (no Voracity). Cowardice lets the Necromouser player pick the tile he flees to.",
+  "game": "builds/0.7.9/CrittersOfCalamity-win64.zip",
+  "gameSize": 68946350,
+  "gameSha256": "b3a2a35a69b67b73288752f108d18d3dd8672337d58d21cc33748f36a1b907d6",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

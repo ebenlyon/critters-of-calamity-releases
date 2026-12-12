@@ -1,9 +1,9 @@
 {
-  "version": "0.7.6",
-  "notes": "Turn Guide: abilities that place tiles show how many you have left, Recruit and summoning abilities show how many units are left in your supply, and each faction's abilities list is in its own color. Rules: Windmill can remove Glacier Tiles. Curly Tail's Hunger and Momentum do nothing at Level 0. Emperor Penguin can be summoned again after he is removed (one at a time). Briar Propagation reaches 3 tiles, and the new Wither ability lets a Blooming Briar remove itself for 1 Wood and 2 Thorn Seed Tokens up to 3 tiles away. A Recruit that places nothing no longer uses an action. Lord of War is 6/0/3 and Horned Beast is 6/6/3. Locked Chest now costs 1 Wood and 1 Gold and disassembles for 1 Gold. Faction and unit names drop 'The'. The faction board's supply counts are now always correct (Glacier Tiles and Iceberg Walls).",
-  "game": "builds/0.7.6/CrittersOfCalamity-win64.zip",
-  "gameSize": 69253425,
-  "gameSha256": "226baf02bed48cfcd315ff16559e1c0e0521047910deac56a026c612e4475272",
+  "version": "0.7.7",
+  "notes": "Squirrels are orange now, and every faction's Turn Guide abilities are shown in that faction's own color. Necro-mouser: Miasma Tiles can be set up anywhere, even near the Citadel (just not on it), and there is no limit on how many special units Necromancy summons. Horse Hair Brush is used in the Excavation phase. Buying a Traded Good no longer gives the buyer 1 Authority (the Capybaras still gain 1, and the buyer still gains 1 when using the card). Ceremonial Bow and Arrow costs 1 Wood. Faction boards updated to match.",
+  "game": "builds/0.7.7/CrittersOfCalamity-win64.zip",
+  "gameSize": 69245223,
+  "gameSha256": "7cc2bfbe699d9fcf8435c0ab565460b06acf29ee5f8a2fa71f84f2c9a9cdc1c8",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

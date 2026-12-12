@@ -1,9 +1,9 @@
 {
-  "version": "0.7.5",
-  "notes": "Units face the right way again: toward the camera at rest, and toward where they walk, fight, chop, dig or fish. Looting no longer shows a dice popup; the board shows the dig or the catch instead. Battles now play in order: the dice roll and stay on screen while the units lunge at each other, then the battle math and any effects that change a roll, then the damage, with the fallen tipping over before the result screen.",
-  "game": "builds/0.7.5/CrittersOfCalamity-win64.zip",
-  "gameSize": 69252428,
-  "gameSha256": "dd7e75cb9e44a74dd850572cd8afff63c7fb4d6ae23a2682410832800aa60e4b",
+  "version": "0.7.6",
+  "notes": "Turn Guide: abilities that place tiles show how many you have left, Recruit and summoning abilities show how many units are left in your supply, and each faction's abilities list is in its own color. Rules: Windmill can remove Glacier Tiles. Curly Tail's Hunger and Momentum do nothing at Level 0. Emperor Penguin can be summoned again after he is removed (one at a time). Briar Propagation reaches 3 tiles, and the new Wither ability lets a Blooming Briar remove itself for 1 Wood and 2 Thorn Seed Tokens up to 3 tiles away. A Recruit that places nothing no longer uses an action. Lord of War is 6/0/3 and Horned Beast is 6/6/3. Locked Chest now costs 1 Wood and 1 Gold and disassembles for 1 Gold. Faction and unit names drop 'The'. The faction board's supply counts are now always correct (Glacier Tiles and Iceberg Walls).",
+  "game": "builds/0.7.6/CrittersOfCalamity-win64.zip",
+  "gameSize": 69253425,
+  "gameSha256": "226baf02bed48cfcd315ff16559e1c0e0521047910deac56a026c612e4475272",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

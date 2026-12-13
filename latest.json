@@ -1,9 +1,9 @@
 {
-  "version": "0.8.1",
-  "notes": "Ability and summoning animations: every faction ability (all factions but the Capybara Caravan) now plays its own effect on the board while the units using it cast, and every special unit gets its own summoning entrance. Simpler Blooming Briar and Thorned Sapling models that match the other factions' style.",
-  "game": "builds/0.8.1/CrittersOfCalamity-win64.zip",
-  "gameSize": 69362617,
-  "gameSha256": "3aa657d4eb6ed87dce7153cf197a65312edda84fae9ce8f17f650de36c9703de",
+  "version": "0.8.2",
+  "notes": "New Necromouser, Bloat, Vanguard and Brute models from the new designs, and a shorter Skeleton.",
+  "game": "builds/0.8.2/CrittersOfCalamity-win64.zip",
+  "gameSize": 70151520,
+  "gameSha256": "fb351788fc27c69ede2349e69462c0da42ad52f63e74030e3fa980a758cd211b",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.3.0"
 }

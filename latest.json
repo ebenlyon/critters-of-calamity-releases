@@ -1,9 +1,9 @@
 {
-  "version": "0.8.17",
-  "notes": "Thoracic Hinges is a Mutation again: drafting it replaces the Queen's Nesting. New evolution cheat sheet for the Carnivorous Queen in the Turn Guide, with each stage's Attack, Defense and HP, the Feeding it needs, the Voracity and Authority it gives and how many Mutations she has. Chicken Consul: a fortress tier now levels up from total progress instead of one turn: deal HP damage or remove units equal to the tier, over one turn or many (a tier 2 fortress needs 2), and it counts whether the Consul attacks or defends. The comeback rule now checks only whether a faction has no basic and no special units on the board, for every faction (buildings don't matter). Capybaras no longer place streams in setup. Squirrels set up with 3 Squirrels on the Bunker tile. The Pyromaniac is summoned free while there are 2 or more Fire Tiles on the board. A building destroyed in round 1 (fire included) lets you place a new one and 1 basic unit on a legal tile. If a faction has no legal setup tile it starts on the legal tile farthest from the other factions. The Toadstool Apothecaries keep 3 tiles from everyone in setup and everyone keeps 3 from them. Moving now ticks every unit on the tile to start with. Fixed the launcher's Patch Notes button (the launcher updates itself to 1.4.2).",
-  "game": "builds/0.8.17/CrittersOfCalamity-win64.zip",
-  "gameSize": 103222361,
-  "gameSha256": "1aa929a1661f08358d3463626daebcd2102c32bdc0d2c95f71e785d9c5d71e57",
+  "version": "0.8.18",
+  "notes": "Runs cooler: the game now caps its frame rate at 60 fps by default (it used to draw as many frames as the graphics card could) and drops to 10 fps while its window is in the background or minimized. Settings has a new Frame rate choice: 30, 60 or 120 fps, or Unlimited.",
+  "game": "builds/0.8.18/CrittersOfCalamity-win64.zip",
+  "gameSize": 103223601,
+  "gameSha256": "f8339bc534cace53ab227f0628d689493a331f42217626001dbd8c7543a8f1e6",
   "launcher": "launcher/Launcher.exe",
   "launcherVersion": "1.4.2"
 }
